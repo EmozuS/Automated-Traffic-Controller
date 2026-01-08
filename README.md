@@ -1,7 +1,7 @@
 # Automated-Traffic-Controller
 Finite State Machine design for a traffic system featuring asynchronous safety interrupts.
 
-![Schematic Preview](Schematic/State_Machine.png)
+![Schematic Preview](Schematic/State Machine.png)
 *Figure 1: Complete System Schematic featuring Control Logic, Timing Subsystems, and I/O.*
 
 ## 📌 Project Overview
